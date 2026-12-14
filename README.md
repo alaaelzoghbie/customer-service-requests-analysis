@@ -60,6 +60,7 @@ I repeated the analysis in SQL Server to practice querying. I imported the data,
 | Requests by channel | Call 2,184 (54.6%), WhatsApp 855, Mobile App 612, Email 349 |
 | Busiest weekdays | Sunday 883, Monday 841; Friday lowest with 267 |
 | Busiest month | August 442; lowest February 297 |
+| Slowest to resolve | Pool Permit about 6.9 days, Carpentry 4.9; Gas fastest at 0.9 |
 
 The queries are in `ticket_analysis.sql`. SQL skills used: `GROUP BY`, `ORDER BY`, `COUNT`, `AVG`, `DATEDIFF`, `ROW_NUMBER()`, subqueries and `CAST`.
 
