@@ -1,4 +1,4 @@
-# Customer Service Requests Analysis (Excel)
+# Customer Service Requests Analysis (Excel + SQL)
 
 Analysis of 4,000 home-service requests, built to practice a full data analysis workflow: cleaning, analysis with Pivot Tables, and a dashboard.
 
@@ -48,6 +48,7 @@ Microsoft Excel: Pivot Tables, PivotCharts, formulas (`TRIM`, `PROPER`, `TEXT`, 
 - `Home_Service_Requests_Practice_Data.xlsx`: raw synthetic data
 - `tickets_clean.xlsx`: cleaned data, Pivot Tables and charts
 - `dashboard.png`: dashboard screenshot
+- `ticket_analysis.sql`: SQL queries
 
 ## SQL Analysis (SQL Server)
 
