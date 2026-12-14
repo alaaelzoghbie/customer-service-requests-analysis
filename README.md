@@ -48,3 +48,18 @@ Microsoft Excel: Pivot Tables, PivotCharts, formulas (`TRIM`, `PROPER`, `TEXT`, 
 - `Home_Service_Requests_Practice_Data.xlsx`: raw synthetic data
 - `tickets_clean.xlsx`: cleaned data, Pivot Tables and charts
 - `dashboard.png`: dashboard screenshot
+
+## SQL Analysis (SQL Server)
+
+I repeated the analysis in SQL Server to practice querying. I imported the data, removed duplicate Ticket_IDs with `ROW_NUMBER()`, and checked that the SQL results match the Excel Pivot Tables.
+
+| Question | Result |
+|---|---|
+| Top request category | Material Entry Permit: 1,185 of 4,000 tickets |
+| Requests by channel | Call 2,184 (54.6%), WhatsApp 855, Mobile App 612, Email 349 |
+| Busiest weekdays | Sunday 883, Monday 841; Friday lowest with 267 |
+| Busiest month | August 442; lowest February 297 |
+
+The queries are in `ticket_analysis.sql`. SQL skills used: `GROUP BY`, `ORDER BY`, `COUNT`, `AVG`, `DATEDIFF`, `ROW_NUMBER()`, subqueries and `CAST`.
+
+Note: `AVG` on integer values truncates decimals in SQL Server, so I cast values to `DECIMAL` before averaging.
