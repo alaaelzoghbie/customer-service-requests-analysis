@@ -2,7 +2,7 @@
 
 Analysis of 4,000 home-service requests, built to practice a full data analysis workflow: cleaning, analysis with Pivot Tables, and a dashboard.
 
-> **Note:** The data is **synthetic**. It was generated for practice, modeled on request types typical in a real-estate developer's customer service. It contains no real customer or company data.
+> **Note:** The data is **synthetic**. It was generated for practice, modeled on request types typical in a real-estate customer service. It contains no real customer or company data.
 
 ## Dashboard
 
